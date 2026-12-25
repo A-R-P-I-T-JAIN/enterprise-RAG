@@ -1,0 +1,28 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+requests
+numpy
+
+
+google-generativeai
+langchain-google-genai 
+sentence-transformers
+
+
+qdrant-client
+pinecone
+
+
+#  Data Ingestion and Document Parsing
+unstructured
+python-pptx
+python-docx
+pypdf
+beautifulsoup4
+pdfplumber
+
+
+# Observability
+logfire[fastapi,requests]
+loguru

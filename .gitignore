@@ -1,0 +1,12 @@
+# Environment and local secrets
+.env
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Generated data and local logs
+processed_data/
+.logfire/
+*.log
